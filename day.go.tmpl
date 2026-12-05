@@ -16,5 +16,8 @@ func day{{DAY}}(ctx *shared.Context) error {
 	scanner := bufio.NewScanner(f)
 	for scanner.Scan() {
 		line := scanner.Text()
+    _ = line
 	}
+
+  return nil
 }
