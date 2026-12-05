@@ -13,6 +13,7 @@ import (
 	"github.com/CerealBoy/adventofcode/year2023"
 	"github.com/CerealBoy/adventofcode/year2024"
 	"github.com/CerealBoy/adventofcode/year2025"
+	"github.com/CerealBoy/adventofcode/year2026"
 	"github.com/alecthomas/kong"
 )
 
@@ -28,6 +29,7 @@ var cli struct {
 	Year2023 year2023.Cmd `cmd help:"Year 2023 for the question."`
 	Year2024 year2024.Cmd `cmd help:"Year 2024 for the question."`
 	Year2025 year2025.Cmd `cmd help:"Year 2025 for the question."`
+	Year2026 year2026.Cmd `cmd help:"Year 2026 for the question."`
 
 	Debug bool `help:"Enable debug mode." short:"d"`
 	Test  bool `help:"Whether the test should be used." short:"t"`
